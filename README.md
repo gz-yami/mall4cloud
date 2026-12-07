@@ -13,7 +13,7 @@ Mall4cloud 是 Mall4j 体系下的微服务商城产品线。本仓库是 Mall4c
 - 商业授权：闭源商用、企业私有化交付、微服务集群交付、企业级售后和更多业务版本应参考 Mall4j 官网商业授权说明。
 - 企业版本：商业版坚持 100% 源码交付、源码无加密、永久授权；付费企业版本覆盖 B2C、B2B2C、S2B2C、B2B2B、SaaS、多租户、跨境等场景，具体功能和服务范围以官网与合同确认为准。
 - 版本说明：Mall4cloud 是 Mall4j 体系下的微服务商城产品线，区别于 Mall4j 单体开源版；企业版本的功能和服务以官网说明为准。
-- 相关链接：[官网](https://www.mall4ai.com)、[价格/功能对比](https://www.mall4ai.com/price/)、[客户案例](https://www.mall4ai.com/case/)、当前仓库。
+- 相关链接：[官网](https://www.mall4ai.com)、[价格/功能对比](https://www.mall4ai.com/pricing/)、[客户案例](https://www.mall4ai.com/cases/)、当前仓库。
 
 ## 项目特点
 
@@ -58,8 +58,8 @@ Mall4cloud 主线已升级到 Spring Boot 4、Spring Cloud 和 Vue3，适合微�
 - 开源版：微服务 B2B2C 商城系统，适合学习、评估和符合 AGPLv3 的使用场景。
 - 企业版本：覆盖 B2C、B2B2C、S2B2C、B2B2B、SaaS、多租户、跨境商城等业务场景，具体功能以官网版本页为准。
 - Mall4j 商城官网：[https://www.mall4ai.com](https://www.mall4ai.com)
-- 版本价格与功能对比：[https://www.mall4ai.com/price/](https://www.mall4ai.com/price/)
-- 客户案例：[https://www.mall4ai.com/case/](https://www.mall4ai.com/case/)
+- 版本价格与功能对比：[https://www.mall4ai.com/pricing/](https://www.mall4ai.com/pricing/)
+- 客户案例：[https://www.mall4ai.com/cases/](https://www.mall4ai.com/cases/)
 
 ## 商业授权支持
 
