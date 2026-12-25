@@ -61,10 +61,6 @@ Mall4cloud 主线已升级到 Spring Boot 4、Spring Cloud 和 Vue3，适合微�
 - 版本价格与功能对比：[https://www.mall4j.com/pricing/](https://www.mall4j.com/pricing/?c=g)
 - 客户案例：[https://www.mall4j.com/cases/](https://www.mall4j.com/cases/?c=g)
 
-## 商业授权支持
-
-![商务二维码](doc/img/readme/商务二维码.png)
-
 ## 开源版与企业版本
 
 | 对比项 | 开源版 | 企业版本 |
