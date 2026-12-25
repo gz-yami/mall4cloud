@@ -14,9 +14,9 @@
 
 除开源版本外，本商城还提供商业版本的商城，欲知详情，请访问官网。
 
-商城官网：https://www.mall4j.com
+商城官网：https://www.mall4j.com?c=g
 
-商城使用 AGPLv3 开源，请遵守 AGPLv3 的相关条款，或者联系作者获取商业授权(https://www.mall4j.com)
+商城使用 AGPLv3 开源，请遵守 AGPLv3 的相关条款，或者联系作者获取商业授权(https://www.mall4j.com?c=g)
 
 
 
@@ -116,7 +116,7 @@ pnpm run build
 ![](doc/img/readme/image-20231130110607548.png)
 
 ## 提交反馈
-- Mall4j官网 https://www.mall4j.com
+- Mall4j官网 https://www.mall4j.com?c=g
 - 如需购买商业版源码，请联系商务微信
 
   ![输入图片说明](https://19838323.s21i.faiusr.com/4/4/ABUIABAEGAAgksmNlAYojomK2gIwrAI4rAI!160x160.png)
